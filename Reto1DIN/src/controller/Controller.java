@@ -1,9 +1,6 @@
 package controller;
 
-import model.DBUserAccessor;
-import model.DataAccessible;
-import model.FileUserDataAccessor;
-import model.User;
+import model.*;
 
 /**
  * @author Jago128
